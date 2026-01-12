@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "96210644523",
+    "project_id": "ai-english-learning-app-ca489",
+    "storage_bucket": "ai-english-learning-app-ca489.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96210644523:android:c56eb81e3974aa8431846e",
+        "android_client_info": {
+          "package_name": "com.ai.learning.quiz.game.english.learning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnI6uUspEX9Z_0aWzvk5gUmQlmFpXTvi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

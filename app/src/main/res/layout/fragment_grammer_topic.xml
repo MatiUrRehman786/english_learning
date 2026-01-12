@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".ui.bottom_sheets.GrammarTopicFragment"
+
+
+    >
+
+    <ImageView
+        android:id="@+id/categoryImage"
+        android:layout_width="@dimen/_50sdp"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:contentDescription="@string/app_name"
+        android:elevation="1dp"
+        android:src="@drawable/number_money"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/containerCll"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintStart_toStartOf="@+id/containerCll"
+        app:layout_constraintTop_toTopOf="@+id/containerCll" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/containerCll"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:background="@drawable/top_rounded_bg"
+        android:padding="@dimen/_20sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/crossImage"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="@dimen/_25sdp"
+            android:contentDescription="@string/app_name"
+            android:padding="@dimen/_3sdp"
+            android:src="@drawable/cross_image"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/categoryName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/league_spartan_bold"
+            android:text="@string/number_and_money"
+            android:textColor="@color/app_first_color"
+            android:textSize="@dimen/_17ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/wordText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:fontFamily="@font/league_spartan_medium"
+            android:text="@string/word"
+            android:textColor="@color/black_text"
+            android:textSize="@dimen/_15ssp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/categoryName" />
+
+        <TextView
+            android:id="@+id/wordSubText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_2sdp"
+            android:fontFamily="@font/league_spartan"
+            android:gravity="start"
+            android:text="@string/sharpen_your_speaking_skills_by_ncomparing_and_practicing_sounds"
+            android:textColor="@color/gray_100"
+            android:textSize="@dimen/_13ssp"
+            app:layout_constraintEnd_toStartOf="@+id/startWordsBt"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/wordText" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/startWordsBt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/league_spartan_semibold"
+            android:paddingBottom="@dimen/_7sdp"
+            android:text="@string/start"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            app:backgroundTint="@color/app_first_color"
+            app:layout_constraintBottom_toBottomOf="@+id/wordSubText"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/wordSubText"
+            app:layout_constraintTop_toTopOf="@+id/wordSubText"
+            app:layout_constraintWidth_percent="0.3" />
+
+        <TextView
+            android:id="@+id/phraseText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/league_spartan_medium"
+            android:text="@string/phrase"
+            android:textColor="@color/black_text"
+            android:textSize="@dimen/_15ssp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/wordSubText" />
+
+        <TextView
+            android:id="@+id/phraseSubText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_2sdp"
+            android:fontFamily="@font/league_spartan"
+            android:gravity="start"
+            android:text="@string/master_your_phrase_by_listening_n_amp_comparing_with_ease"
+            android:textColor="@color/gray_100"
+            android:textSize="@dimen/_13ssp"
+            app:layout_constraintEnd_toStartOf="@+id/startPhraseBt"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/phraseText" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/startPhraseBt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/league_spartan_semibold"
+            android:paddingBottom="@dimen/_7sdp"
+            android:text="@string/start"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            app:backgroundTint="@color/app_first_color"
+            app:layout_constraintBottom_toBottomOf="@+id/phraseSubText"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/phraseSubText"
+            app:layout_constraintTop_toTopOf="@+id/phraseSubText"
+            app:layout_constraintWidth_percent="0.3" />
+
+        <TextView
+            android:id="@+id/quizText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/league_spartan_medium"
+            android:text="@string/quiz"
+            android:textColor="@color/black_text"
+            android:textSize="@dimen/_15ssp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/phraseSubText" />
+
+        <TextView
+            android:id="@+id/quizSubText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_2sdp"
+            android:fontFamily="@font/league_spartan"
+            android:gravity="start"
+            android:text="@string/boost_your_learning_with_quick_n_amp_dynamic_quizzes"
+            android:textColor="@color/gray_100"
+            android:textSize="@dimen/_13ssp"
+            app:layout_constraintEnd_toStartOf="@+id/startQuizBt"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/quizText" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/startQuizBt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/league_spartan_semibold"
+            android:paddingBottom="@dimen/_7sdp"
+            android:text="@string/start"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            app:backgroundTint="@color/app_first_color"
+            app:layout_constraintBottom_toBottomOf="@+id/quizSubText"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/quizSubText"
+            app:layout_constraintTop_toTopOf="@+id/quizSubText"
+            app:layout_constraintWidth_percent="0.3" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

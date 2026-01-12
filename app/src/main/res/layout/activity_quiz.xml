@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_second_color"
+    tools:context=".ui.activities.quiz.QuizActivity">
+
+    <ImageView
+        android:id="@+id/back"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:background="@drawable/image_bg_ripple_oval"
+        android:contentDescription="@string/app_name"
+        android:padding="@dimen/_3sdp"
+        android:src="@drawable/back_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/subCaption"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHeight_percent="0.0325"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/caption" />
+
+    <TextView
+        android:id="@+id/caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:text="@string/quiz"
+        android:textAllCaps="true"
+        android:textColor="@color/black_text"
+        android:textSize="@dimen/_18ssp"
+        android:layout_marginTop="@dimen/_20sdp"
+        app:layout_constraintStart_toEndOf="@id/back"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/subCaption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan"
+        android:text="@string/sharpen_your_speaking_skills"
+        android:textColor="@color/gray_100"
+        android:textSize="@dimen/_11ssp"
+        app:layout_constraintStart_toStartOf="@id/caption"
+        app:layout_constraintTop_toBottomOf="@+id/caption"
+        />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_7sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:indeterminate="false"
+        android:indeterminateTint="@color/gray_200"
+        android:max="100"
+        android:progress="20"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_goneMarginTop="@dimen/_20sdp"
+        android:progressDrawable="@drawable/linear_progress_bar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/subCaption"
+        app:layout_constraintWidth_percent="0.8" />
+
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/polygon"
+        android:fontFamily="@font/league_spartan"
+        android:gravity="center"
+        android:padding="@dimen/_3sdp"
+        android:text="1"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_10ssp"
+        app:layout_constraintBottom_toBottomOf="@id/progressBar"
+        app:layout_constraintEnd_toStartOf="@+id/text2"
+        app:layout_constraintStart_toStartOf="@id/progressBar"
+        app:layout_constraintTop_toTopOf="@id/progressBar" />
+
+    <TextView
+        android:id="@+id/text2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/polygon_gray"
+        android:fontFamily="@font/league_spartan"
+        android:gravity="center"
+        android:padding="@dimen/_3sdp"
+        android:text="2"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_10ssp"
+        app:layout_constraintBottom_toBottomOf="@id/progressBar"
+        app:layout_constraintEnd_toStartOf="@+id/text3"
+        app:layout_constraintStart_toEndOf="@+id/text1"
+        app:layout_constraintTop_toTopOf="@id/progressBar" />
+
+    <TextView
+        android:id="@+id/text3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/polygon_gray"
+        android:fontFamily="@font/league_spartan"
+        android:gravity="center"
+        android:padding="@dimen/_3sdp"
+        android:text="3"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_10ssp"
+        app:layout_constraintBottom_toBottomOf="@id/progressBar"
+        app:layout_constraintEnd_toStartOf="@+id/text4"
+        app:layout_constraintStart_toEndOf="@+id/text2"
+        app:layout_constraintTop_toTopOf="@id/progressBar" />
+
+    <TextView
+        android:id="@+id/text4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/polygon_gray"
+        android:fontFamily="@font/league_spartan"
+        android:gravity="center"
+        android:padding="@dimen/_3sdp"
+        android:text="4"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_10ssp"
+        app:layout_constraintBottom_toBottomOf="@id/progressBar"
+        app:layout_constraintEnd_toEndOf="@id/progressBar"
+        app:layout_constraintStart_toEndOf="@+id/text3"
+        app:layout_constraintTop_toTopOf="@id/progressBar" />
+
+    <TextView
+        android:id="@+id/questionStatement"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:gravity="center"
+        android:text="@string/i_set_an_alarm_to_wake_up_at_nsunrise_because_i_enjoy_the_nmorning_light"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_18ssp"
+        android:layout_marginTop="@dimen/_20sdp"
+        app:layout_constraintTop_toBottomOf="@+id/progressBar"
+        app:layout_constraintStart_toStartOf="@+id/progressBar"
+        app:layout_constraintEnd_toEndOf="@+id/progressBar"
+
+        />
+    <TextView
+        android:id="@+id/questionText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan_medium"
+        android:gravity="center"
+        android:text="@string/i_set_an_alarm_to_wake_up_at_nsunrise_because_i_enjoy_the_nmorning_light"
+        android:textColor="@color/app_first_color"
+        android:textSize="@dimen/_16ssp"
+        android:layout_marginTop="@dimen/_10sdp"
+        app:layout_constraintTop_toBottomOf="@+id/questionStatement"
+        app:layout_constraintStart_toStartOf="@+id/progressBar"
+        app:layout_constraintEnd_toEndOf="@+id/progressBar"
+
+        />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/optionRv"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_10sdp"
+        tools:listitem="@layout/item_grammar_quiz"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        app:layout_constraintTop_toBottomOf="@+id/questionText"
+        app:layout_constraintBottom_toTopOf="@+id/continueButton"
+        />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/continueButton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:text="@string/continues"
+        app:layout_constraintHeight_percent="0.09"
+        android:textSize="@dimen/_16ssp"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:paddingBottom="@dimen/_7sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        app:layout_constraintStart_toStartOf="@id/optionRv"
+        app:layout_constraintEnd_toEndOf="@id/optionRv"
+        app:layout_constraintTop_toBottomOf="@id/optionRv"
+        app:layout_constraintBottom_toTopOf="@id/adsBannerPlaceHolder"
+        />
+    <FrameLayout
+        android:id="@+id/adsBannerPlaceHolder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:maxHeight="70dp"
+        app:layout_constraintHeight_max="70dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        >
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/_5sdp"
+    android:paddingVertical="@dimen/_10sdp"
+    >
+
+
+
+
+        <ImageView
+            android:id="@+id/fromImg"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/number_money"
+            android:visibility="visible"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            />
+
+        <TextView
+            android:id="@+id/fromText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_gravity="center"
+            android:fontFamily="@font/league_spartan_medium"
+            android:textSize="@dimen/_14ssp"
+            android:text="@string/number_and_money"
+            android:gravity="center_vertical"
+            android:textColor="@color/black_text"
+            app:layout_constraintStart_toEndOf="@+id/fromImg"
+            app:layout_constraintTop_toTopOf="@+id/fromImg"
+            app:layout_constraintBottom_toBottomOf="@+id/fromImg"
+            app:layout_constraintEnd_toStartOf="@+id/arrowImage"
+            />
+
+        <ImageView
+            android:id="@+id/arrowImage"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/arrow_next"
+            app:layout_constraintStart_toEndOf="@+id/fromText"
+            app:layout_constraintTop_toTopOf="@+id/fromText"
+            app:layout_constraintBottom_toBottomOf="@+id/fromText"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

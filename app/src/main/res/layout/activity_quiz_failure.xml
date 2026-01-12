@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white" >
+
+    <ImageView
+        android:id="@+id/topBarsImage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/top_bars"
+        android:scaleType="fitXY"
+        app:layout_constraintDimensionRatio="w,1.25:1"
+        app:layout_constraintHeight_percent="0.25"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+
+    <ImageView
+        android:id="@+id/levelBg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/polygon_bg"
+        android:layout_marginTop="@dimen/_20sdp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHeight_percent="0.2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/topBarsImage"
+        app:layout_constraintBottom_toTopOf="@+id/congratsText"
+        />
+
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5/5"
+        android:fontFamily="@font/league_spartan_bold"
+        android:textSize="@dimen/_42ssp"
+        android:textColor="@color/white"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="@+id/levelBg"
+        app:layout_constraintEnd_toEndOf="@+id/levelBg"
+        app:layout_constraintTop_toTopOf="@+id/levelBg"
+        app:layout_constraintBottom_toBottomOf="@+id/levelBg"
+        />
+
+    <TextView
+        android:id="@+id/congratsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/don_t_give_up"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:textSize="@dimen/_24ssp"
+        android:textColor="#EEC41A"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:textAllCaps="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/levelBg"
+        app:layout_constraintBottom_toTopOf="@+id/continueButton"
+        />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/continueButton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:text="@string/try_again"
+        app:layout_constraintHeight_percent="0.075"
+        app:layout_constraintWidth_percent="0.8"
+        android:textSize="@dimen/_15ssp"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:paddingBottom="@dimen/_7sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:textColor="@color/white"
+        android:layout_marginBottom="@dimen/_5sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/homeButton"
+        />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/homeButton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:text="@string/home"
+        app:layout_constraintHeight_percent="0.075"
+        android:textSize="@dimen/_15ssp"
+        android:textColor="@color/black"
+        app:backgroundTint="@color/white"
+        app:strokeWidth="1dp"
+        app:strokeColor="@color/app_first_color"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:paddingBottom="@dimen/_7sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        app:layout_constraintWidth_percent="0.8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/adsBannerPlaceHolder"
+        />
+
+    <FrameLayout
+        android:id="@+id/adsBannerPlaceHolder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:maxHeight="70dp"
+        app:layout_constraintHeight_max="70dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        >
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

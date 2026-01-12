@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_first_color">#675DFF</color>
+    <color name="app_second_color">#F8F8FF</color>
+    <color name="black_text">#242424</color>
+    <color name="purple_50">#EBEAFF</color>
+    <color name="purple_100">#B091F6</color>
+    <color name="purple_200">#8D6AFF</color>
+    <color name="blue_300">#A0A5FF</color>
+    <color name="green_300">#72C9C3</color>
+    <color name="gray_100">#959599</color>
+    <color name="gray_200">#7B7B7B</color>
+    <color name="gray_300">#D9D9D9</color>
+    <color name="white_stroke">#E2E8F0</color>
+    <color name="blue_400">#C7DAF4</color>
+    <color name="green">#26D598</color>
+    <color name="red">#FF6066</color>
+</resources>

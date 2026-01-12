@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_second_color"
+    tools:context=".ui.activities.ai_bot.AiBotChatActivity">
+
+    <ImageView
+        android:id="@+id/back"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:contentDescription="@string/app_name"
+        android:padding="@dimen/_3sdp"
+        android:src="@drawable/back_arrow"
+        android:background="@drawable/image_bg_ripple_oval"
+        app:layout_constraintBottom_toBottomOf="@id/subCaption"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHeight_percent="0.0325"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/caption" />
+
+    <TextView
+        android:id="@+id/caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_7sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:text="@string/ai_chat"
+        android:textAllCaps="true"
+        android:textColor="@color/black_text"
+        android:textSize="@dimen/_18ssp"
+        app:layout_constraintStart_toEndOf="@id/back"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/subCaption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan"
+        android:text="@string/chat_with_the_ai_in_any_language"
+        android:textColor="@color/gray_100"
+        android:textSize="@dimen/_11ssp"
+        app:layout_constraintStart_toStartOf="@id/caption"
+        app:layout_constraintTop_toBottomOf="@+id/caption" />
+
+    <ImageView
+        android:id="@+id/waveImage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/voice_waves"
+        app:layout_constraintBottom_toTopOf="@+id/startVoiceCaption"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/subCaption"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/startVoiceCaption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:text="@string/start_chat"
+        android:textColor="@color/app_first_color"
+        android:textSize="@dimen/_20ssp"
+        app:layout_constraintBottom_toTopOf="@+id/startVoiceSubCaption"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/waveImage" />
+
+    <TextView
+        android:id="@+id/startVoiceSubCaption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan"
+        android:gravity="center"
+        android:text="@string/begin_your_exploration_and_connect_nwith_ai_like_never_before"
+        android:textColor="@color/gray_100"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintBottom_toTopOf="@+id/addChatLL"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/startVoiceCaption" />
+
+    <LinearLayout
+        android:id="@+id/addChatLL"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="@dimen/_12sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:background="@drawable/round_button"
+        android:clickable="true"
+        android:contentDescription="@string/app_name"
+        android:focusable="true"
+        android:foreground="@drawable/ripple_white_bg"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/adsBannerPlaceHolder"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.055"
+        app:layout_constraintWidth_percent="0.25">
+
+        <ImageView
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:contentDescription="@string/app_name"
+            android:padding="@dimen/_2sdp"
+            android:src="@drawable/add_chat_bt"
+            app:layout_constraintEnd_toStartOf="@+id/talkText" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_3sdp"
+            android:fontFamily="@font/league_spartan_semibold"
+            android:gravity="center_vertical"
+            android:text="@string/chat"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_14ssp" />
+    </LinearLayout>
+
+
+    <ScrollView
+        android:id="@+id/contentScroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        android:layout_marginVertical="@dimen/_10sdp"
+        app:layout_constraintBottom_toTopOf="@id/inputLl"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/subCaption">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            >
+
+            <LinearLayout
+                android:id="@+id/inputResultLl"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_35sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginEnd="@dimen/_12sdp"
+                android:background="@drawable/rounded_stroke_bg"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHeight_percent="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/inputResultText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/_15sdp"
+                    android:gravity="start"
+                    android:fontFamily="@font/league_spartan_medium"
+                    android:textSize="@dimen/_14ssp"
+                    android:textColor="@color/black_text"
+                    />
+
+            </LinearLayout>
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@+id/aiTextBgView"
+                android:layout_width="@dimen/_25sdp"
+                android:layout_height="@dimen/_25sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginEnd="@dimen/_5sdp"
+                android:background="@color/blue_400"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toStartOf="@id/outputResultLl"
+                app:layout_constraintHeight_percent="0.0475"
+                app:layout_constraintTop_toTopOf="@id/outputResultLl"
+                app:roundPercent="1" />
+
+
+            <TextView
+                android:id="@+id/aiText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/league_spartan_bold"
+                android:gravity="start"
+                android:text="@string/ai"
+                android:textAllCaps="true"
+                android:textColor="@color/app_first_color"
+                android:textSize="@dimen/_12ssp"
+                app:layout_constraintBottom_toBottomOf="@+id/aiTextBgView"
+                app:layout_constraintEnd_toEndOf="@+id/aiTextBgView"
+                app:layout_constraintStart_toStartOf="@+id/aiTextBgView"
+                app:layout_constraintTop_toTopOf="@+id/aiTextBgView" />
+
+            <LinearLayout
+                android:id="@+id/outputResultLl"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:background="@drawable/rounded_stroke_bg"
+
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="@id/inputResultLl"
+                app:layout_constraintStart_toStartOf="@id/inputResultLl"
+                app:layout_constraintTop_toBottomOf="@+id/inputResultLl">
+                <TextView
+                    android:id="@+id/outputResultText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/_15sdp"
+                    android:gravity="center"
+                    android:textColor="@color/black_text"
+                    android:fontFamily="@font/league_spartan_medium"
+                    android:textSize="@dimen/_14ssp"
+                    />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+
+    <LinearLayout
+        android:id="@+id/inputLl"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:background="@drawable/round_button"
+        android:backgroundTint="@color/white"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/adsBannerPlaceHolder"
+        app:layout_constraintHeight_percent="0.06"
+        app:layout_constraintStart_toStartOf="@id/back"
+        app:layout_constraintWidth_percent="0.775">
+
+        <EditText
+            android:id="@+id/inputEt"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/league_spartan"
+            android:hint="@string/start_typing_here"
+            android:paddingHorizontal="@dimen/_15sdp"
+            android:paddingVertical="@dimen/_5sdp"
+            android:textColor="@color/black_text"
+            android:textColorHint="@color/gray_100"
+            android:textSize="@dimen/_12ssp" />
+
+    </LinearLayout>
+
+
+    <ImageView
+        android:id="@+id/sendButton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/send_message"
+        app:layout_constraintBottom_toBottomOf="@id/inputLl"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHeight_percent="0.05"
+        app:layout_constraintStart_toEndOf="@id/inputLl"
+        app:layout_constraintTop_toTopOf="@id/inputLl" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/initialGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        app:constraint_referenced_ids="waveImage,startVoiceCaption,startVoiceSubCaption,addChatLL" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/contentGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="inputLl,sendButton"
+
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/chatBotRv"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginVertical="@dimen/_5sdp"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        tools:listitem="@layout/item_chat_bot_history"
+        app:spanCount="2"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/subCaption"
+        app:layout_constraintBottom_toTopOf="@+id/addChatLL"
+        />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/animation"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHeight_percent="0.25"
+        android:layout_marginTop="@dimen/_20sdp"
+       app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:visibility="gone"
+        app:lottie_rawRes="@raw/chatbot_animation" />
+
+    <FrameLayout
+        android:id="@+id/adsBannerPlaceHolder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:maxHeight="70dp"
+        app:layout_constraintHeight_max="70dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        >
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

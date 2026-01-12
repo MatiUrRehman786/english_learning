@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/game_result_bg"
+    tools:context=".ui.activities.game.GameResultActivity">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide60"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.5" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contentCll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/top_rounded_bg"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.45"
+        app:layout_constraintStart_toStartOf="parent"
+        >
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.175" />
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/league_spartan_bold"
+            android:text="@string/your_score_5_10"
+            android:textColor="@color/app_first_color"
+            android:textSize="@dimen/_20ssp"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:layout_constraintBottom_toTopOf="@+id/subText"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/guide25" />
+
+        <TextView
+            android:id="@+id/subText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/league_spartan"
+            android:text="@string/keep_practicing_to_level_up_your_skills_n_amp_unlock_new_challenges"
+            android:textColor="@color/black_text"
+            android:textSize="@dimen/_14ssp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_5sdp"
+            app:layout_constraintBottom_toTopOf="@+id/playBt"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/scoreText"
+            />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/playBt"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:fontFamily="@font/league_spartan_semibold"
+            android:paddingBottom="@dimen/_7sdp"
+            android:text="@string/play"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_14ssp"
+            android:layout_marginTop="@dimen/_10sdp"
+            app:layout_constraintTop_toBottomOf="@+id/subText"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.165"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintWidth_percent="0.75"
+            app:rippleColor="@color/app_second_color"
+            app:layout_constraintBottom_toTopOf="@+id/homeBt"
+            />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/homeBt"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:fontFamily="@font/league_spartan_semibold"
+            android:paddingBottom="@dimen/_7sdp"
+            android:text="@string/home"
+            android:textColor="@color/app_first_color"
+            android:textSize="@dimen/_14ssp"
+            app:backgroundTint="@color/white"
+            app:strokeColor="@color/app_first_color"
+            app:strokeWidth="@dimen/_1sdp"
+            app:layout_constraintTop_toBottomOf="@+id/playBt"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.165"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintWidth_percent="0.75"
+            app:rippleColor="@color/app_first_color"
+            android:layout_marginBottom="@dimen/_10sdp"
+            app:layout_constraintBottom_toTopOf="@+id/adsBannerPlaceHolder"
+            />
+
+        <FrameLayout
+            android:id="@+id/adsBannerPlaceHolder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:maxHeight="70dp"
+            app:layout_constraintHeight_max="70dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            >
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/winner_cup"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="@id/contentCll"
+        app:layout_constraintHeight_percent="0.15"
+        app:layout_constraintStart_toStartOf="@id/contentCll"
+        app:layout_constraintTop_toBottomOf="@+id/guide60" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

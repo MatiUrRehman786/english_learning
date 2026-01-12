@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.activities.game.GameActivity">
+
+
+    <ImageView
+        android:id="@+id/back"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:background="@drawable/image_bg_ripple_oval"
+        android:contentDescription="@string/app_name"
+        android:padding="@dimen/_3sdp"
+        android:src="@drawable/back_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/subCaption"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHeight_percent="0.0325"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/caption" />
+
+    <TextView
+        android:id="@+id/caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:fontFamily="@font/league_spartan_semibold"
+        android:text="@string/game"
+        android:textAllCaps="true"
+        android:textColor="@color/black_text"
+        android:textSize="@dimen/_18ssp"
+        android:layout_marginTop="@dimen/_20sdp"
+        app:layout_constraintStart_toEndOf="@id/back"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/subCaption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/league_spartan"
+        android:text="@string/compete_in_fun_to_sharpen_your_skills"
+        android:textColor="@color/gray_100"
+        android:textSize="@dimen/_11ssp"
+        app:layout_constraintStart_toStartOf="@id/caption"
+        app:layout_constraintTop_toBottomOf="@+id/caption"
+        />
+
+
+    <TextView
+        android:id="@+id/questionText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/ai_learning"
+        android:textSize="@dimen/_18ssp"
+        android:textColor="@color/black_text"
+        android:textAllCaps="true"
+        android:gravity="center"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:fontFamily="@font/league_spartan_semibold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/subCaption"
+
+        />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottiView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/adsBannerPlaceHolder"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/questionText"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:layout_constraintHeight_percent="0.75"
+        app:lottie_rawRes="@raw/juice_animation"
+        />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lemon1Cll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintDimensionRatio="w,1.75:1"
+        app:layout_constraintHeight_percent="0.15"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lottiView"
+        app:layout_constraintBottom_toTopOf="@+id/lemon2Cll"
+        >
+        <ImageView
+            android:id="@+id/lemon1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/lemon_downward"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+
+            />
+        <TextView
+            android:id="@+id/optionText_01"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/ai_learning"
+            android:textSize="@dimen/_13ssp"
+            android:textColor="@color/black_text"
+            android:textAllCaps="true"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/league_spartan_semibold"
+            app:layout_constraintStart_toStartOf="@id/lemon1"
+            app:layout_constraintEnd_toEndOf="@id/lemon1"
+            app:layout_constraintTop_toTopOf="@id/lemon1"
+            app:layout_constraintBottom_toBottomOf="@id/lemon1"
+
+            />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lemon2Cll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_30sdp"
+        app:layout_constraintDimensionRatio="w,1.75:1"
+        app:layout_constraintHeight_percent="0.15"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lemon1Cll"
+        app:layout_constraintBottom_toBottomOf="@id/lottiView"
+        >
+        <ImageView
+            android:id="@+id/lemon2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/lemon_upward"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+
+            />
+
+        <TextView
+            android:id="@+id/optionText_02"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/ai_learning"
+            android:textSize="@dimen/_13ssp"
+            android:textColor="@color/black_text"
+            android:textAllCaps="true"
+            android:gravity="center"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:fontFamily="@font/league_spartan_semibold"
+            app:layout_constraintStart_toStartOf="@id/lemon2"
+            app:layout_constraintEnd_toEndOf="@id/lemon2"
+            app:layout_constraintTop_toTopOf="@id/lemon2"
+            app:layout_constraintBottom_toBottomOf="@id/lemon2"
+
+            />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <FrameLayout
+        android:id="@+id/adsBannerPlaceHolder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:maxHeight="70dp"
+        app:layout_constraintHeight_max="70dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        >
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

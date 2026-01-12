@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
+    <application
+        android:name=".application.AiLearningApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AIEnglishLearning"
+        tools:targetApi="31">
+        <activity
+            android:name=".ui.activities.translator.TranslatorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.PremiumActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.quiz.QuizFailureActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.game.GameResultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.DrawerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.start_up_activities.OnBoardingThreeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.start_up_activities.OnBoardingTwoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.start_up_activities.OnBoardingOneActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.start_up_activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.activities.quiz.LevelCompletionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.quiz.QuizLevelActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.quiz.QuizActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.grammar.GrammarQuizActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.grammar.GrammarTranslationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.grammar.CategoriesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.grammar.LanguageSelectionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.ai_bot.AiBotChatActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden|adjustPan" />
+        <activity
+            android:name=".ui.activities.MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.activities.game.GameActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.activities.ai_bot.AiBotVoiceActivity"
+            android:exported="true" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/admob_app_id" />
+    </application>
+
+</manifest>
